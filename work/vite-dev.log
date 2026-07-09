@@ -1,0 +1,13 @@
+
+  [32m[1mVITE[22m v6.4.3[39m  [2mready in [0m[1m1023[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+
+🌼   [35mdaisyUI[39m [2m4.12.24[22m
+├─ [32m✔︎[39m 2 themes added[2m		https://daisyui.com/docs/themes[22m
+╰─ [32m★[39m [0mStar daisyUI on GitHub[0m	[2mhttps://github.com/saadeghi/daisyui[22m
+
+[2m9:01:28 pm[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/Home.jsx, /src/components/Sidebar/FilterSidebar.jsx, /src/components/Sidebar/ActiveFilterChips.jsx, /src/components/Sidebar/PriceSlider.jsx, /src/components/Product/Pagination.jsx, /src/components/Sidebar/SortDropdown.jsx, /src/components/Layout/Navbar.jsx, /src/components/Sidebar/RatingFilter.jsx, /src/components/Sidebar/CategoryFilter.jsx[22m
+[2m9:01:28 pm[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/Home.jsx, /src/components/Sidebar/FilterSidebar.jsx, /src/components/Sidebar/ActiveFilterChips.jsx, /src/components/Sidebar/PriceSlider.jsx, /src/components/Product/Pagination.jsx, /src/components/Sidebar/SortDropdown.jsx, /src/components/Layout/Navbar.jsx, /src/components/Sidebar/RatingFilter.jsx, /src/components/Sidebar/CategoryFilter.jsx[22m
+[2m9:01:30 pm[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/Home.jsx, /src/components/Sidebar/FilterSidebar.jsx, /src/components/Sidebar/ActiveFilterChips.jsx, /src/components/Sidebar/PriceSlider.jsx, /src/components/Product/Pagination.jsx, /src/components/Sidebar/SortDropdown.jsx, /src/components/Layout/Navbar.jsx, /src/components/Sidebar/RatingFilter.jsx, /src/components/Sidebar/CategoryFilter.jsx[22m
+[2m9:01:33 pm[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/index.css, /src/pages/Home.jsx, /src/components/Sidebar/FilterSidebar.jsx, /src/components/Sidebar/ActiveFilterChips.jsx, /src/components/Sidebar/PriceSlider.jsx[22m

@@ -1,0 +1,18 @@
+<svg width="520" height="360" viewBox="0 0 520 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Empty product search illustration</title>
+  <desc id="desc">Marketplace shelves and a search lens showing no matching products.</desc>
+  <rect width="520" height="360" rx="24" fill="#F8FAFC"/>
+  <rect x="92" y="84" width="248" height="178" rx="14" fill="#E2E8F0"/>
+  <rect x="118" y="110" width="196" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="118" y="152" width="82" height="74" rx="10" fill="#14B8A6"/>
+  <rect x="216" y="152" width="98" height="74" rx="10" fill="#60A5FA"/>
+  <path d="M98 252H334" stroke="#94A3B8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="352" cy="178" r="54" fill="#FEF3C7" stroke="#F59E0B" stroke-width="12"/>
+  <path d="M391 217L434 260" stroke="#F59E0B" stroke-width="18" stroke-linecap="round"/>
+  <path d="M336 178H368" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M352 162V194" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="116" cy="286" r="10" fill="#14B8A6"/>
+  <circle cx="158" cy="300" r="8" fill="#60A5FA"/>
+  <circle cx="392" cy="96" r="9" fill="#F59E0B"/>
+  <circle cx="420" cy="120" r="6" fill="#14B8A6"/>
+</svg>
